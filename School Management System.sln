@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "School Management System", "School Management System\School Management System.pyproj", "{851D6FFE-D956-4A41-A6A5-1707FF116CA8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{851D6FFE-D956-4A41-A6A5-1707FF116CA8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{851D6FFE-D956-4A41-A6A5-1707FF116CA8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{851D6FFE-D956-4A41-A6A5-1707FF116CA8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{851D6FFE-D956-4A41-A6A5-1707FF116CA8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {787C48F5-2FB3-4A12-8257-2886DEE072FD}
+	EndGlobalSection
+EndGlobal
